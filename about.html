@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Phub Lham Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">🌟 Phub Lham</div>
+  <div class="menu">
+    <a onclick="showPage('about')">About</a>
+    <a onclick="showPage('skills')">Skills</a>
+    <a onclick="showPage('experience')">Experience</a>
+    <a onclick="showPage('projects')">Projects</a>
+    <a onclick="showPage('certificates')">Certificates & Awards</a>
+    <a onclick="showPage('references')">References</a>
+  </div>
+</nav>
+
+<!-- ABOUT -->
+<form class="main-form" action="#" method="post">
+<section id="about" class="section active">
+  <div class="card">
+    <img class="profile-image" src=""  ">
+    <h1 class="animated-title">Phub Lham</h1>
+    <p class="title">Physics Graduate | Aspiring Web Developer</p>
+    <p>📞 +975 17943757</p>
+    <p>📧 phublham143506@gmail.com</p>
+    <p>📍 Bhutan</p>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+  <h2>⚡ Skills</h2>
+  <div class="grid">
+    <div class="box">HTML & CSS</div>
+    <div class="box">Video Editing</div>
+    <div class="box">Data Analysis</div>
+    <div class="box">Dashboard Management</div>
+    <div class="box">Leadership</div>
+    <div class="box">Time Management</div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="section">
+  <h2>💼 Experience</h2>
+
+  <div class="card2">
+    <h3>Contract Teacher – Dagana</h3>
+    <p>Delivered engaging lessons, monitored student progress, and maintained an organized classroom environment.</p>
+  </div>
+
+  <div class="card2">
+    <h3>Volunteer Tutor – Kazhi Primary School</h3>
+    <p>Mentored students with personalized support and collaborated with teachers to reinforce classroom learning.</p>
+  </div>
+
+  <div class="card2">
+    <h3>Dashboard Manager – NSB Bhutan</h3>
+    <p>Managed performance dashboards, ensured data quality, and produced insights for decision-making.</p>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <h2>🔬 Projects</h2>
+
+  <div class="card2">
+    <h3>Renewable Energy Optimization</h3>
+    <p>Studied solar and hydropower efficiency.</p>
+  </div>
+
+  <div class="card2">
+    <h3>EV Charging System Model</h3>
+    <p>Designed EV charging infrastructure.</p>
+  </div>
+</section>
+
+<!-- CERTIFICATES & AWARDS -->
+<section id="certificates" class="section">
+  <h2>🏆 Certificates & Awards</h2>
+
+  <div class="card2">
+    <h3>College Football Player</h3>
+    <p>Represented my college on the football team with dedication, teamwork, and strong competitive spirit.</p>
+  </div>
+
+  <div class="card2">
+    <h3>College Resident Leader</h3>
+    <p>Served as a residential leader, guided student activities, and promoted a positive campus community.</p>
+  </div>
+
+  <div class="card2">
+    <h3>Scout Leadership</h3>
+    <p>Developed leadership, discipline, and outdoor skills through active participation in scouting.</p>
+  </div>
+</section>
+
+<!-- REFERENCES -->
+<section id="references" class="section">
+  <h2>📇 References</h2>
+
+  <div class="card2">
+    <h3>Lecturer Sherubtse College</h3>
+    <p>77543363</p>
+    <p>ugyenDorji.scoe@ru.edu.bt</p>
+  </div>
+
+  <div class="card2">
+    <h3>Gup Kazhi Gewog</h3>
+    <p>17685855</p>
+  </div>
+</section>
+
+  <div class="form-actions">
+    <button type="submit">Submit</button>
+  </div>
+</form>
+
+<script>
+function showPage(pageId) {
+  let sections = document.querySelectorAll('.section');
+  sections.forEach(section => section.classList.remove('active'));
+  document.getElementById(pageId).classList.add('active');
+}
+</script>
+
+</body>
+</html>
